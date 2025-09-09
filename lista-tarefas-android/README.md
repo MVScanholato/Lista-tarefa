@@ -27,7 +27,7 @@ Permite criar, listar, atualizar e remover tarefas de forma rápida e organizada
 
 ### 📥 Clonar o repositório
 ```bash
-git clone https://github.com/rafabalko/lista-tarefas.git
+git clone https://github.com/MVScanholato
 cd lista-tarefas/lista-tarefas-android
 ```
 ### ✅ Rodando pelo Android Studio
@@ -70,8 +70,8 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ## Rodapé
 Desenvolvido por **Rafael Balko**.  
-[GitHub](https://github.com/rafabalko)  
-[Instagram](https://www.instagram.com/rafaabalko/?hl=pt-br)
+[GitHub](https://github.com/MVScanholato)  
+[Instagram](https://www.instagram.com/mariavictoriasds/?next=%2F)
 
 
 

@@ -121,6 +121,6 @@ mvn spring-boot:run
 
 ---
 ## Rodapé
-Desenvolvido por **Rafael Balko**.  
-[GitHub](https://github.com/rafabalko)  
-[Instagram](https://www.instagram.com/rafaabalko/?hl=pt-br)
+Desenvolvido por **Maria Victória Scanholato**.  
+[GitHub](https://github.com/MVScanholato)  
+[Instagram](https://www.instagram.com/mariavictoriasds/?next=%2F)
